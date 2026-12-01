@@ -7,8 +7,8 @@ function App() {
       {/* Hero Section */}
       <section className="hero">
         <div className="overlay">
-          <h1>Welcome!</h1>
-          <p>Discover my passions, stories and aspirations.</p>
+          <h1 className="welcome">Welcome!</h1>
+          <p className="welcome">Discover my passions, stories and aspirations.</p>
           <img src="/profile.png" alt="My profile" className="hero-profile" />
           <button
             className="cta"
@@ -49,14 +49,14 @@ function App() {
           The combining cultures have shaped my fundamentals and ignited my passion for technology.
           <br /><br />
           In {" "}
-          <a href="https://www.utoronto.ca" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.utoronto.ca" target="_blank" rel="noopener noreferrer" style={{ color: "#00bdf6", fontWeight: "bold" }}>
             University of Toronto
           </a>
           , I dived further into the digital world in which I specialized in:
         </p>
         <ul className="pinpoints">
           <li>{" "}
-          <a href="https://utsc.calendar.utoronto.ca/specialist-program-computer-science-information-systems-stream-science-scspe0455" target="_blank" rel="noopener noreferrer">
+          <a href="https://utsc.calendar.utoronto.ca/specialist-program-computer-science-information-systems-stream-science-scspe0455" target="_blank" rel="noopener noreferrer" style={{ color: "#00bdf6", fontWeight: "bold" }}>
             Computer Science - Information Systems Stream
           </a></li>
         </ul>
@@ -73,7 +73,7 @@ function App() {
       </section>
       {/* Contact Section */}
       <section className="contact">
-        <h2>Get in Touch</h2>
+        <h2 className="touch">Get in Touch</h2>
         <p>
           <br />
           HK: +852 6574-5867<br />
@@ -81,8 +81,13 @@ function App() {
           Gmail: alfredhongha@gmail.com<br />
           <br />
           You are welcomed to visit my {" "}
-          <a href="https://www.linkedin.com/in/alfred-tze-hong-ha" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.linkedin.com/in/alfred-tze-hong-ha" target="_blank" rel="noopener noreferrer" style={{ color: "white", fontWeight: "bold" }}>
             LinkedIn
+          </a>
+          <br />
+          and {" "}
+          <a href="https://github.com/xxlalfredo99" target="_blank" rel="noopener noreferrer" style={{ color: "white", fontWeight: "bold" }}>
+            Github
           </a>
         </p>
       </section>
